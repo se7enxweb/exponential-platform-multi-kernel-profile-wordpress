@@ -31,4 +31,9 @@ conformance:
       status:
       - 200
       - 301
+  missing_path: /__mkb_conformance_missing__/
   p95_ms: 1000
+last_conformance:
+  date: '2026-12-20'
+  upstream_version: '6.9.12'
+  result: pass
