@@ -39,4 +39,4 @@ jobs:
             gh issue create --title "$title" --body "The weekly upstream check found a release the version matrix does not cover. Run the Multi-Kernel conformance suite against it (exponential:kernel:conformance), then add the version to profile.yaml."
           fi
       - name: Conformance against a live upstream
-        run: echo "Runs with the Multi-Kernel bundle (exponential:kernel:conformance <instance> --profile=profile.yaml --report=...) once the CI can install the private bundle."
+        run: echo "Runs with the Multi-Kernel bundle (exponential:kernel:conformance <instance> --profile-file=profile.yaml --report=...) once the CI can install the private bundle."
