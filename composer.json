@@ -1,0 +1,43 @@
+{
+    "name": "se7enxweb/exponential-platform-multi-kernel-profile-wordpress",
+    "description": "Exponential Platform Multi-Kernel Bridge profile for WordPress 6.x: supported versions, transport and conformance probes.",
+    "type": "exponential-mkb-profile",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-wordpress",
+    "authors": [
+        {
+            "name": "7x",
+            "email": "info@se7enx.com",
+            "homepage": "https://se7enx.com"
+        }
+    ],
+    "keywords": [
+        "exponential",
+        "platform",
+        "multi-kernel",
+        "profile",
+        "wordpress"
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "justinrainbow/json-schema": "^6.0",
+        "symfony/yaml": "^5.4 || ^6.4 || ^7.0 || ^8.0"
+    },
+    "extra": {
+        "exponential-mkb": {
+            "profile": "profile.yaml"
+        },
+        "branch-alias": {
+            "dev-1.x": "1.0.x-dev"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": false
+    },
+    "scripts": {
+        "test": "php bin/validate-profile"
+    }
+}

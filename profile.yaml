@@ -1,0 +1,34 @@
+# Exponential Platform Multi-Kernel Bridge profile: WordPress 6.x. Schema: profile.schema.json (schema 1).
+schema: 1
+name: wordpress
+kernel: wordpress
+description: WordPress 6.x
+upstream:
+  package: johnpbloch/wordpress-core
+  releases: https://api.wordpress.org/core/version-check/1.7/
+versions:
+  '6': supported
+  '5': removed
+transport:
+  type: fastcgi
+  script: index.php
+  php: '7.4'
+identity: assertion
+companion: mu-plugins/exp-mkb-companion.php (in the WordPress bridge)
+cookies: path
+cache_tag_header: auto
+conformance:
+  probes:
+  - name: front page
+    path: /
+    expect:
+      status:
+      - 200
+      body_contains: <html
+  - name: feed
+    path: /feed/
+    expect:
+      status:
+      - 200
+      - 301
+  p95_ms: 1000

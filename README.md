@@ -1,0 +1,34 @@
+# Exponential Platform Multi-Kernel profile: wordpress
+
+`se7enxweb/exponential-platform-multi-kernel-profile-wordpress` describes WordPress 6.x for the Exponential
+Platform Multi-Kernel Bridge (MKB, decision 54):
+
+- `versions`: the upstream versions and their lifecycle (`supported`, `deprecated`, `removed`);
+  `kernel:doctor` warns on a deprecated version and fails on a removed or unlisted one;
+- `transport`: how the upstream is reached (FastCGI front controllers or HTTP) and the PHP floor
+  for its pool;
+- `conformance`: the probes `exponential:kernel:conformance <instance>` runs through the platform's
+  own proxy path, plus the bridge's rules (correlation id, no hop-by-hop headers, cookies scoped to
+  the public path, no internal redirects, a missing page stays a 404) and a p95 budget;
+- `last_conformance`: the result of the latest weekly run, read by `kernel:doctor`.
+
+> **Status: private, in development.** Not on Packagist and not released. Branch `1.x`: profile
+> schema 1. Profiles describe the upstream, so one branch serves every platform line.
+
+The package type is `exponential-mkb-profile`; the bundle finds installed profiles through
+Composer's installed.json. Nothing here depends on the upstream itself.
+
+## Checks
+
+```bash
+composer update
+php bin/validate-profile          # profile.yaml against profile.schema.json
+php bin/check-upstream <source>   # the current upstream release against the version matrix
+```
+
+The weekly workflow runs the upstream check every Monday and opens an issue when a new upstream
+major is not in the matrix yet.
+
+## License
+
+GPL-2.0-or-later. See `LICENSE`.
