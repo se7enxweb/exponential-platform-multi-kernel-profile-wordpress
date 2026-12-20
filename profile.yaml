@@ -1,12 +1,13 @@
-# Exponential Platform Multi-Kernel Bridge profile: WordPress 6.x. Schema: profile.schema.json (schema 1).
+# Exponential Platform Multi-Kernel Bridge profile: WordPress 6.x and 7.x. Schema: profile.schema.json (schema 1).
 schema: 1
 name: wordpress
 kernel: wordpress
-description: WordPress 6.x
+description: WordPress 6.x and 7.x
 upstream:
   package: johnpbloch/wordpress-core
   releases: https://api.wordpress.org/core/version-check/1.7/
 versions:
+  '7': supported
   '6': supported
   '5': removed
 transport:

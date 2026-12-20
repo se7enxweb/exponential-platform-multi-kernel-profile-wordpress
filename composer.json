@@ -30,7 +30,8 @@
             "profile": "profile.yaml"
         },
         "branch-alias": {
-            "dev-1.x": "1.0.x-dev"
+            "dev-1.x": "1.0.x-dev",
+            "dev-next": "1.1.x-dev"
         }
     },
     "config": {
