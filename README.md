@@ -1,5 +1,7 @@
 # Exponential Platform Multi-Kernel profile: wordpress
 
+Versioned WordPress profile for the Exponential Platform Multi-Kernel bundle: supported, deprecated and removed WordPress versions, transport, conformance probes and budgets, checked weekly against new upstream releases. Keeps WordPress 6 and 7 installs inside Exponential Platform verified.
+
 `se7enxweb/exponential-platform-multi-kernel-profile-wordpress` describes WordPress 6.x for the Exponential
 Platform Multi-Kernel Bridge (MKB, decision 54):
 
@@ -12,7 +14,7 @@ Platform Multi-Kernel Bridge (MKB, decision 54):
   the public path, no internal redirects, a missing page stays a 404) and a p95 budget;
 - `last_conformance`: the result of the latest weekly run, read by `kernel:doctor`.
 
-> **Status: private, in development.** Not on Packagist and not released. Branch `1.x`: profile
+> **Status:** on Packagist as the development version `1.x-dev`; tagged releases follow. Branch `1.x`: profile
 > schema 1. Profiles describe the upstream, so one branch serves every platform line.
 
 The package type is `exponential-mkb-profile`; the bundle finds installed profiles through
@@ -24,12 +26,11 @@ Composer's installed.json. Nothing here depends on the upstream itself.
 composer require se7enxweb/exponential-platform-multi-kernel-profile-wordpress:^1.0
 ```
 
-Usually not needed by hand: the `wordpress` bridge requires it, so requiring the bridge installs it. Until the first release it installs from its public GitHub
-repository (see the bundle's `docs/install.md`).
+Usually not needed by hand: the `wordpress` bridge requires it, so requiring the bridge installs it. It is on Packagist as `1.x-dev`.
 
 ## Upgrade notes
 
-Nothing is released yet. Schema 1 is the only schema; a profile written for it keeps validating.
+Schema 1 is the only schema; a profile written for it keeps validating.
 New optional keys (`conformance.missing_path`) do not change the schema version.
 
 ## Checks

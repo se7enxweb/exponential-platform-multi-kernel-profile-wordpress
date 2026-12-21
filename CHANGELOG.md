@@ -2,7 +2,7 @@
 
 ## Unreleased (1.x)
 
-Nothing is released yet. Profile schema 1.
+Profile schema 1.
 
 - Added: wordpress 7 supported (decision 11 widened on 2026-12-21; branch `next` merged).
 - Added: Profile for WordPress 6.x: version matrix, transport, conformance probes.
