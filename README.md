@@ -18,6 +18,20 @@ Platform Multi-Kernel Bridge (MKB, decision 54):
 The package type is `exponential-mkb-profile`; the bundle finds installed profiles through
 Composer's installed.json. Nothing here depends on the upstream itself.
 
+## Install
+
+```bash
+composer require se7enxweb/exponential-platform-multi-kernel-profile-wordpress:^1.0
+```
+
+Usually not needed by hand: the `wordpress` bridge requires it, so requiring the bridge installs it. Until the first release it installs from the private GitHub
+repository (see the bundle's `docs/install.md`).
+
+## Upgrade notes
+
+Nothing is released yet. Schema 1 is the only schema; a profile written for it keeps validating.
+New optional keys (`conformance.missing_path`) do not change the schema version.
+
 ## Checks
 
 ```bash
@@ -28,6 +42,10 @@ php bin/check-upstream <source>   # the current upstream release against the ver
 
 The weekly workflow runs the upstream check every Monday and opens an issue when a new upstream
 major is not in the matrix yet.
+
+## Code quality
+
+The scripts in `bin/` pass PHPStan level 8 and the Symfony coding standard, both in CI.
 
 ## License
 
