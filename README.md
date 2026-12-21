@@ -24,7 +24,7 @@ Composer's installed.json. Nothing here depends on the upstream itself.
 composer require se7enxweb/exponential-platform-multi-kernel-profile-wordpress:^1.0
 ```
 
-Usually not needed by hand: the `wordpress` bridge requires it, so requiring the bridge installs it. Until the first release it installs from the private GitHub
+Usually not needed by hand: the `wordpress` bridge requires it, so requiring the bridge installs it. Until the first release it installs from its public GitHub
 repository (see the bundle's `docs/install.md`).
 
 ## Upgrade notes
