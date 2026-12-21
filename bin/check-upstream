@@ -5,7 +5,7 @@
  * Weekly upstream check: reads the current upstream release and tells whether the profile's version
  * matrix covers its major. Exit 0 covered, 3 a new major is not in the matrix (the weekly workflow
  * opens an issue), 1 the release could not be read.
- *   bin/check-upstream <wordpress|packagist:<vendor/package>|github:<owner/repo>>
+ *   bin/check-upstream <wordpress|packagist:<vendor/package>|github:<owner/repo>>.
  */
 
 declare(strict_types=1);
